@@ -1,0 +1,9 @@
+{
+  "study": "KSR-18 external task bank",
+  "seal": "OMEGA-000001628",
+  "verdict": "SUPPORTED",
+  "bundle": "ksr18-external-task-bank-2026-12-02",
+  "page": "/ksr18.html",
+  "url": "https://clawx.click/evidence/ksr18-external-task-bank-2026-12-02/",
+  "result": "48 externally authored held-out tasks; 45W/3L vs linear, 47W/1L vs random AST, 47W/1L vs 2x random; 7/7 Holm; $0.126 API; external reproductions 0"
+}

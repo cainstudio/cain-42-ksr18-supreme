@@ -1,0 +1,18 @@
+{"tasks":[
+{"name":"sin_prod_cos_diff","description":"Sine of a product plus a cosine of a difference","expr":"sin(x0*x1) + 0.5*cos(x2 - x3)"},
+{"name":"tanh_gate_gaussian","description":"Saturating interaction damped by a Gaussian envelope","expr":"tanh(x0 + x1*x2) * exp(-0.2*x3**2)"},
+{"name":"rational_plus_abs","description":"Product over a quadratic denominator plus an absolute value","expr":"x0*x1/(1 + x2**2) + abs(x3)"},
+{"name":"log_radius_minus_sin","description":"Log of a squared radius minus a sine-weighted term","expr":"log(1 + x0**2 + x1**2) - sin(x2)*x3"},
+{"name":"sqrt_tanh_quad","description":"Square-root scaling times a tanh difference plus a quadratic","expr":"sqrt(1 + x0**2) * tanh(x1 - x2) + x3**2/4"},
+{"name":"max_min_product","description":"Product of a max and a min","expr":"max(x0, x1) * min(x2, x3)"},
+{"name":"piecewise_compare","description":"Branch on x2 versus x3 between a product and a quadratic form","expr":"(x0*x1 if x2 > x3 else x0 - x1**2)"},
+{"name":"gaussian_cos_cubic","description":"Gaussian envelope times a cosine plus a cubic term","expr":"exp(-(x0**2 + x1**2)/4) * cos(2*x2) + 0.3*x3**3"},
+{"name":"floor_sin_mix","description":"Floor step in x0 plus a sine interaction","expr":"floor(x0) + sin(x1*x3) * x2"},
+{"name":"abs_products","description":"Product of absolute values minus a bilinear term","expr":"abs(x0 - x1) * abs(x2 + x3) - x0*x3"},
+{"name":"poly_over_cos","description":"Cubic-like polynomial terms with a cosine-modulated denominator","expr":"x0**2*x1 - x2**2*x3/(2 + cos(x0))"},
+{"name":"tanh_triple_sin_sq","description":"Tanh of a triple product plus a squared sine scaled by x0","expr":"tanh(x0*x1*x2) + sin(x3)**2 * x0"},
+{"name":"log_trig_scale","description":"Log of a shifted trig sum times a quadratic in x3","expr":"log(2 + sin(x0) + cos(x1)) * (x2 + x3**2)"},
+{"name":"sqrt_abs_cos","description":"Square root of an absolute product minus a cosine of a product","expr":"sqrt(abs(x0*x1) + 0.1) - cos(x2*x3)"},
+{"name":"ratio_abs_sin","description":"Sum over an absolute-difference denominator plus a sine interaction","expr":"(x0 + x1)/(1 + abs(x2 - x3)) + sin(x0*x2)"},
+{"name":"piecewise_sign_product","description":"Branch on the sign of x2*x3 between two nonlinear forms","expr":"(x0**2 + x1 if x2*x3 > 0 else sin(x0) - x1*x3)"}
+]}

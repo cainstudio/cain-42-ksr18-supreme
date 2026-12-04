@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr18_supreme",
+ "files": {
+  "KSR18_SQUARE.json": "79683da6a71a17a0e3c1c64433a0bea3f4a3f2393a86facc33f85f32b0fc36fc",
+  "MODEL_TASKS.json": "d6dbb36fd2d5294866bedeb6e86a90cbc6802046c70c002fcc26f415de6ba604",
+  "KSR18_FREEZE.json": "74506846548b4a0be41783ce0023ddd03aa5fa917db6a584a1540c478dd9c620",
+  "KSR18_PREREGISTRATION.json": "dc3c93f41a38915957f3c39b6212e240f6f4329c1cfc6b89cd7d15ad3d4016c5",
+  "KSR18_TAMPER_REPORT.json": "bc55581bfd1731a1a6ca0559be1eff472edb35a0dc1c03d427f2192e482bded8",
+  "MODEL_RAW_RESPONSE.txt": "96a5c3e2bfa7876114197aaebfd2b26ec5eec6ca1db9e7036bef790deb8c9d6e",
+  "MODEL_RAW_batch3.txt": "692efe1684715d0d7561640cebb4a05b64024b0a32a3f64fa3a8c009bb1e5db9",
+  "KSR18_ROWS.json": "fe5bed5bc90ec04c01e72e16c3aa8182abe9025f408c6640a4f0996047822578",
+  "KSR18_MODEL_TASKS.json": "d6dbb36fd2d5294866bedeb6e86a90cbc6802046c70c002fcc26f415de6ba604",
+  "MODEL_RAW_batch2.txt": "d273c5cc8e5dcd47265cacec898db09eb386d608ec32e5fb4b7a1579e23c20e0",
+  "KSR18_REPORT.json": "dc2e58d241a1f77e02435f62dad825b83690c62359f0fc718b3946b4154dc424",
+  "bundle/KSR18_FREEZE.json": "74506846548b4a0be41783ce0023ddd03aa5fa917db6a584a1540c478dd9c620",
+  "bundle/KSR18_PREREGISTRATION.json": "dc3c93f41a38915957f3c39b6212e240f6f4329c1cfc6b89cd7d15ad3d4016c5",
+  "bundle/KSR18_TAMPER_REPORT.json": "bc55581bfd1731a1a6ca0559be1eff472edb35a0dc1c03d427f2192e482bded8",
+  "bundle/KSR18_ROWS.json": "fe5bed5bc90ec04c01e72e16c3aa8182abe9025f408c6640a4f0996047822578",
+  "bundle/MANIFEST.json": "16eb0c93b8ada73bbb2563145f9cd1dcfc0946aeba74fc8ca5912d3884f74efc",
+  "bundle/verify_ksr18_offline.py": "0fe47045e81404f28a26dd2ccf9e0cabbf64fb96639ef69d924f76c6a21b441a",
+  "bundle/SIGNATURE.json": "db44f0dc56f5d94931bbe3c0ba15240ad0b12b774910fed2a73e71199ddb07ca",
+  "bundle/KSR18_MODEL_TASKS.json": "d6dbb36fd2d5294866bedeb6e86a90cbc6802046c70c002fcc26f415de6ba604",
+  "bundle/MERKLE_ROOT.txt": "2146dc29d1207a2ef3cb51d28f1a30ac7f8712efa358950ddbf08df581748fea",
+  "bundle/KSR18_REPORT.json": "dc2e58d241a1f77e02435f62dad825b83690c62359f0fc718b3946b4154dc424"
+ },
+ "count": 21
+}

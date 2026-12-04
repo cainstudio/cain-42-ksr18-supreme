@@ -1,0 +1,18 @@
+{"tasks":[
+{"name":"pendulum_energy","description":"Mechanical energy of a damped pendulum-like system: kinetic term plus gravitational potential scaled by mass factor.","expr":"0.5*x0*x0 + 9.81*x2*(1 - cos(x1)) + 0.1*x3"},
+{"name":"spring_quadratic_drag","description":"Net force from a linear spring and quadratic drag with signed velocity.","expr":"-x0*x1 - x2*x3*abs(x3)"},
+{"name":"saturated_controller","description":"Control effort from a saturating proportional-integral term minus a coupled derivative-like term.","expr":"tanh(1.5*x0 + 0.4*x1) - 0.3*x2*x3"},
+{"name":"logistic_harvest","description":"Logistic population growth with environment-dependent carrying capacity and saturating harvest.","expr":"x0*x1*(1 - x0/(2 + x2*x2)) - 0.3*x3*x0/(1 + abs(x0))"},
+{"name":"inhibited_enzyme_rate","description":"Michaelis-Menten reaction rate with an inhibitor whose effect is damped by a fourth factor.","expr":"2*abs(x0)*abs(x1)/((1 + abs(x1))*(1 + abs(x2)/(1 + x3*x3)))"},
+{"name":"hill_gene_expression","description":"Hill-type (n=2) gene expression with basal level and competitive repression.","expr":"x2 + x1*(x0*x0)/(1 + x0*x0 + x3*x3)"},
+{"name":"cobb_douglas_cost","description":"Cobb-Douglas-style output with log-shifted inputs minus a quadratic-free interaction cost.","expr":"exp(0.3*log(1 + abs(x0)))*exp(0.7*log(1 + abs(x1))) - 0.2*x2*x3"},
+{"name":"leontief_utility","description":"Leontief complementary-goods utility plus a bounded interaction bonus.","expr":"min(x0, x1) + 0.5*tanh(x2*x3)"},
+{"name":"progressive_tax","description":"Tax with deduction-based base rate and a higher bracket above a threshold modulated by a factor.","expr":"0.1*max(x0 - abs(x1), 0.0) + (0.3*(x0 - x2)*(1 + tanh(x3)) if x0 > x2 else 0.0)"},
+{"name":"wave_interference","description":"Two-wave interference pattern with Gaussian damping envelope.","expr":"(sin(2*x0 - x1*x2) + cos(x0*x3 + x1))*exp(-0.3*x3*x3)"},
+{"name":"gaussian_diffusion","description":"Two-dimensional diffusion kernel with spreading governed by x2 and decay by x3.","expr":"exp(-(x0*x0 + x1*x1)/(1 + x2*x2))/sqrt(1 + x3*x3)"},
+{"name":"lotka_volterra_forced","description":"Prey growth rate with predation, self-crowding and periodic forcing.","expr":"x0*(1.1 - 0.4*x1) - 0.1*x2*x0*x0 + 0.2*sin(x3)"},
+{"name":"holling_type2_predation","description":"Holling type II functional response with interference and predator mortality.","expr":"x1*abs(x0)/(1 + abs(x0) + 0.3*abs(x2)) - 0.2*x3*x1"},
+{"name":"rc_charging_ac","description":"RC charging response with time-constant depending on x2, modulated by phase x3.","expr":"x0*(1 - exp(-abs(x1)/(0.5 + x2*x2)))*cos(x3)"},
+{"name":"quantized_control","description":"Quantized setpoint via floor plus saturating coupling and quadratic penalty.","expr":"0.25*floor(4*x0) + tanh(x1*x2) - 0.1*x3*x3"},
+{"name":"projectile_range_drag","description":"Projectile range with launch angle, exponential drag attenuation and a logarithmic wind correction.","expr":"x0*x0*sin(2*x1)/9.81*exp(-0.1*abs(x2)) + 0.2*log(1 + x3*x3)"}
+]}
